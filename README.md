@@ -85,7 +85,7 @@ Alternatively, you can clone this whole repository and install it however you wa
 Complexity:
 
 ```bash
-python3 -m pip install --upgrade "pip>=26.2.2"   # older pips ship an outdated CA bundle
+python3 -m pip install --upgrade "pip>=26.2.2" "certifi>=2026.10.19"   # pip trusts its own bundled certifi, not the system store
 python3 -m pip install lizard   # default, 27 languages, no toolchain
 brew install swiftlint          # optional Swift bonus, sees closures separately
 ```

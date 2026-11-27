@@ -34,7 +34,7 @@ Do not approximate complexity with regex over `if`/`while`/`for`. CRAP squares c
 ```bash
 mkdir -p .crap
 python3 -m venv .crap/venv
-.crap/venv/bin/python -m pip install -q --upgrade "pip>=26.2.2"   # the venv's bundled pip may carry an outdated CA bundle
+.crap/venv/bin/python -m pip install -q --upgrade "pip>=26.2.2" "certifi>=2026.10.19"   # pip trusts its own bundled certifi, not the system store
 .crap/venv/bin/python -m pip install -q lizard
 .crap/venv/bin/lizard --csv src lib app > .crap/lizard.csv
 ```
