@@ -68,7 +68,8 @@ When using `npx`, you can select exactly which agents you want to use during the
 **Claude Code:**
 
 ```bash
-/plugin install n0an/crap-check
+/plugin marketplace add n0an/skills
+/plugin install crap-check@n0an-skills
 ```
 
 **Gemini:**
@@ -84,7 +85,8 @@ Alternatively, you can clone this whole repository and install it however you wa
 Complexity:
 
 ```bash
-pip install lizard              # default, 27 languages, no toolchain
+python3 -m pip install --upgrade "pip>=26.2.2"   # older pips ship an outdated CA bundle
+python3 -m pip install lizard   # default, 27 languages, no toolchain
 brew install swiftlint          # optional Swift bonus, sees closures separately
 ```
 
